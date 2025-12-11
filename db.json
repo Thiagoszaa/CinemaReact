@@ -1,0 +1,195 @@
+{
+  "filmes": [
+    {
+      "id": 1765389753249,
+      "titulo": "Duro de matar",
+      "sinopse": "testetestetesteteste",
+      "classificacao": "10 anos",
+      "duracao": 120,
+      "elenco": "Thiago",
+      "genero": "Ação",
+      "dataInicial": "2025-12-12",
+      "dataFinal": "2025-12-12"
+    }
+  ],
+  "salas": [
+    {
+      "id": 1765389761808,
+      "numero": 12,
+      "capacidade": 20,
+      "poltronas": [
+        {
+          "numero": 1,
+          "reservada": false
+        },
+        {
+          "numero": 2,
+          "reservada": false
+        },
+        {
+          "numero": 3,
+          "reservada": false
+        },
+        {
+          "numero": 4,
+          "reservada": false
+        },
+        {
+          "numero": 5,
+          "reservada": false
+        },
+        {
+          "numero": 6,
+          "reservada": false
+        },
+        {
+          "numero": 7,
+          "reservada": false
+        },
+        {
+          "numero": 8,
+          "reservada": false
+        },
+        {
+          "numero": 9,
+          "reservada": false
+        },
+        {
+          "numero": 10,
+          "reservada": false
+        },
+        {
+          "numero": 11,
+          "reservada": false
+        },
+        {
+          "numero": 12,
+          "reservada": false
+        },
+        {
+          "numero": 13,
+          "reservada": false
+        },
+        {
+          "numero": 14,
+          "reservada": false
+        },
+        {
+          "numero": 15,
+          "reservada": false
+        },
+        {
+          "numero": 16,
+          "reservada": false
+        },
+        {
+          "numero": 17,
+          "reservada": false
+        },
+        {
+          "numero": 18,
+          "reservada": false
+        },
+        {
+          "numero": 19,
+          "reservada": false
+        },
+        {
+          "numero": 20,
+          "reservada": false
+        }
+      ]
+    }
+  ],
+  "sessoes": [
+    {
+      "id": 1765389780991,
+      "filmeId": 1765389753249,
+      "salaId": 1765389761808,
+      "data": "2925-12-12",
+      "horario": "09:00"
+    }
+  ],
+  "ingressos": [],
+  "vendas": [
+    {
+      "id": 1765389793353,
+      "data": "2025-12-10T18:03:13.353Z",
+      "ingressos": [
+        {
+          "sessaoId": 1765389780991,
+          "filme": "Duro de matar",
+          "salaId": 1765389761808,
+          "data": "2925-12-12",
+          "horario": "09:00",
+          "inteira": 0,
+          "meia": 1,
+          "subtotal": 20
+        }
+      ],
+      "lanches": [
+        {
+          "lancheId": "1",
+          "nome": "Pipoca Média",
+          "valorUnitario": 18,
+          "quantidade": 1,
+          "subtotal": 18
+        },
+        {
+          "lancheId": "2",
+          "nome": "Pipoca Grande",
+          "valorUnitario": 25,
+          "quantidade": 1,
+          "subtotal": 25
+        }
+      ],
+      "totalIngressos": 20,
+      "totalLanches": 43,
+      "total": 63
+    }
+  ],
+  "lanches": [
+    {
+      "id": "1",
+      "nome": "Pipoca Média",
+      "descricao": "Pipoca crocante média com manteiga",
+      "valorUnitario": 18,
+      "imagem": "https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?w=400"
+    },
+    {
+      "id": "2",
+      "nome": "Pipoca Grande",
+      "descricao": "Pipoca grande para compartilhar",
+      "valorUnitario": 25,
+      "imagem": "https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?w=400"
+    },
+    {
+      "id": "3",
+      "nome": "Refrigerante 500ml",
+      "descricao": "Copo 500ml de refrigerante",
+      "valorUnitario": 9,
+      "imagem": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=400"
+    },
+    {
+      "id": "4",
+      "nome": "Combo Pipoca + Refri",
+      "descricao": "Pipoca média + Refrigerante 500ml",
+      "valorUnitario": 25,
+      "imagem": "https://images.unsplash.com/photo-1578849278619-e73505e9610f?w=400"
+    },
+    {
+      "id": "5",
+      "nome": "Nachos",
+      "descricao": "Nachos crocantes com queijo",
+      "valorUnitario": 22,
+      "imagem": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=400"
+    },
+    {
+      "id": "6",
+      "nome": "Hot Dog",
+      "descricao": "Hot dog clássico com molhos",
+      "valorUnitario": 12,
+      "imagem": "https://images.unsplash.com/photo-1612392062798-2dbaa847cc62?w=400"
+    }
+  ]
+}
